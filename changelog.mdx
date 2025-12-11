@@ -1,0 +1,146 @@
+---
+title: Changelog
+description: History of updates to Indrox services, platform enhancements, and documentation changes.
+---
+
+## Overview
+
+Track all changes to Indrox services, including new AI integrations, platform improvements, and documentation updates. You receive notifications for breaking changes and major releases through your dashboard. Review recent updates below to stay current with features that optimize your software development and automation workflows.
+
+<Columns cols={3}>
+  <Card title="Latest Release" icon="zap" href="#latest">
+    Discover v2.1.0 enhancements for AI-driven code generation.
+  </Card>
+  <Card title="Breaking Changes" icon="alert-triangle" href="#breaking">
+    Review migration guides for recent updates.
+  </Card>
+  <Card title="Contribute" icon="github" href="https://github.com/indrox/platform" target="_blank">
+    Submit feedback or report issues.
+  </Card>
+</Columns>
+
+<Update label="2024-10-15" description="v2.1.0" tags={["feature", "improvement"]}>
+
+## New Features
+
+- Added real-time AI code review in the development pipeline.
+- Introduced modular plugin system for custom automation workflows.
+
+## Improvements
+
+- Enhanced scalability for enterprise deployments, supporting `{>1000}` concurrent users.
+- Optimized process automation latency by 40%.
+
+## Bug Fixes
+
+- Resolved intermittent failures in AI model training endpoints.
+- Fixed dashboard refresh issues during peak usage.
+
+</Update>
+
+<Update label="2024-09-20" description="v2.0.0" tags={["feature", "breaking"]}>
+
+## New Features
+
+- Launched full AI integration for SMBs with one-click deployment.
+- Added analytics dashboard for monitoring cost savings.
+
+## Breaking Changes
+
+- Updated API authentication to use `{API_KEY}` headers only. Migrate from legacy tokens.
+
+## Improvements
+
+- Reduced operational costs by integrating serverless architecture.
+
+</Update>
+
+<Update label="2024-08-10" description="v1.5.0" tags={["bugfix", "security"]}>
+
+## Bug Fixes
+
+- Patched security vulnerability in webhook endpoints.
+- Corrected data sync errors between services.
+
+## Improvements
+
+- Improved documentation search with AI-powered relevance ranking.
+
+</Update>
+
+## Stay Updated
+
+Follow these steps to ensure you never miss an update.
+
+<Steps>
+  <Step title="Subscribe to Notifications" icon="bell">
+    Enable email alerts in your Indrox dashboard under Account > Notifications.
+  </Step>
+  <Step title="Check Release Notes" icon="book-open">
+    Visit the [GitHub Releases page](https://github.com/indrox/platform/releases) weekly.
+  </Step>
+  <Step title="Update SDK" icon="download">
+    Install the latest version using your preferred package manager.
+  </Step>
+</Steps>
+
+<Callout kind="tip">
+  For breaking changes like v2.0.0, test in staging first. Use the migration guide linked in each release.
+</Callout>
+
+## Updated SDK Examples
+
+Integrate the new features with these code snippets.
+
+<CodeGroup tabs="JavaScript,Python">
+  ```javascript
+  const indrox = require('indrox-sdk');
+
+  const client = new indrox.Client({ apiKey: 'YOUR_API_KEY' });
+  const review = await client.ai.codeReview({
+    code: 'function example() { return "optimized"; }',
+    language: 'javascript'
+  });
+  console.log(review.suggestions);
+  ```
+  ```python
+  import indrox
+
+  client = indrox.Client(api_key="YOUR_API_KEY")
+  review = client.ai.code_review(
+      code='def example():\n    return "optimized"',
+      language="python"
+  )
+  print(review.suggestions)
+  ```
+</CodeGroup>
+
+## Platform-Specific Update Instructions
+
+<Tabs>
+  <Tab title="Node.js" icon="nodejs">
+    Update your dependencies:
+    ```bash
+    npm update indrox-sdk@latest
+    ```
+    Restart your services to apply AI enhancements.
+  </Tab>
+  <Tab title="Python" icon="python">
+    Refresh your environment:
+    ```bash
+    pip install --upgrade indrox-sdk
+    ```
+    Validate with `indrox --version`.
+  </Tab>
+  <Tab title="Docker" icon="docker">
+    Pull the latest image:
+    ```bash
+    docker pull indrox/platform:latest
+    docker-compose up -d
+    ```
+  </Tab>
+</Tabs>
+
+<Expandable title="Full Archive" default-open="false">
+  Access older changelogs via the Indrox support portal. Contact support@indrox.com for historical data.
+</Expandable>

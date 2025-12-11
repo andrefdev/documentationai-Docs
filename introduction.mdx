@@ -1,0 +1,111 @@
+---
+title: Welcome to Indrox
+description: An overview of Indrox, a technology company specializing in custom software development, AI integration, and process automation to drive business efficiency and scalability.
+---
+
+## Overview
+
+Indrox empowers businesses with custom software development solutions powered by AI and modular architecture. You gain efficiency, scalability, and cost reductions through our services in software development, process automation, and AI integration. We serve SMBs, startups, and enterprises, helping you optimize operations and accelerate growth.
+
+<Callout kind="success">
+Indrox's mission is to transform your business processes with intelligent, scalable software that adapts as you grow.
+</Callout>
+
+## Core Services
+
+Indrox offers three core services designed to meet your unique needs.
+
+<Columns cols={3}>
+  <Card title="Custom Software Development" icon="code" href="/docs/software-development">
+    Build tailored applications using modern stacks like React, Node.js, and cloud-native architectures. Scale seamlessly with microservices.
+  </Card>
+  <Card title="AI Integration" icon="zap" href="/docs/ai-integration">
+    Embed machine learning models into your workflows. Automate decisions with natural language processing and predictive analytics.
+  </Card>
+  <Card title="Process Automation" icon="settings" href="/docs/process-automation">
+    Streamline operations with RPA and workflow tools. Reduce manual tasks and errors across your teams.
+  </Card>
+</Columns>
+
+## Benefits by Business Type
+
+Choose Indrox based on your scale and goals.
+
+<Tabs>
+  <Tab title="SMBs" icon="users">
+    Affordable solutions that fit tight budgets. Automate routine tasks to free up your small team for high-value work. Expect `<30%` cost savings on operations within the first year.
+  </Tab>
+  <Tab title="Startups" icon="rocket">
+    Rapid prototyping and MVP development. Integrate AI early to gain competitive edges. Launch faster with modular codebases that evolve with your product.
+  </Tab>
+  <Tab title="Enterprises" icon="trending-up">
+    Enterprise-grade security and scalability. Migrate legacy systems to cloud-native setups. Achieve compliance with robust auditing and data governance.
+  </Tab>
+</Tabs>
+
+## How Indrox Drives Your Success
+
+Our modular approach ensures flexibility. You start with a discovery phase, then iterate through development sprints.
+
+<Steps>
+  <Step title="Discovery" icon="search">
+    Share your goals. We analyze your current processes and identify automation opportunities.
+  </Step>
+  <Step title="Development" icon="code">
+    Build using agile methods. Test AI models with real data for accuracy.
+  </Step>
+  <Step title="Deployment" icon="upload-cloud">
+    Deploy to your cloud provider. Monitor performance with integrated dashboards.
+  </Step>
+</Steps>
+
+## Sample AI Integration Code
+
+Integrate our AI services easily. Here's how you process customer feedback with sentiment analysis.
+
+<CodeGroup tabs="JavaScript,Python">
+  ```javascript
+  const indroxAI = require('indrox-ai-sdk');
+  const YOUR_API_KEY = 'your-api-key-here';
+
+  async function analyzeFeedback(text) {
+    const response = await indroxAI.sentiment({
+      apiKey: YOUR_API_KEY,
+      text: text
+    });
+    return response.sentiment; // 'positive', 'negative', 'neutral'
+  }
+
+  analyzeFeedback('Great product, fast delivery!');
+  ```
+  ```python
+  from indrox_ai import IndroxAI
+  YOUR_API_KEY = 'your-api-key-here'
+
+  client = IndroxAI(api_key=YOUR_API_KEY)
+
+  def analyze_feedback(text):
+      response = client.sentiment(text=text)
+      return response.sentiment  # 'positive', 'negative', 'neutral'
+
+  analyze_feedback('Great product, fast delivery!')
+  ```
+</CodeGroup>
+
+<Expandable title="Advanced Customization Options" default-open="false">
+Customize further with webhooks for real-time updates.
+
+```javascript
+// Webhook handler example
+app.post('/webhook/indrox', (req, res) => {
+  const { event, data } = req.body;
+  if (event === 'ai-analysis-complete') {
+    // Update your database
+    console.log(`Analysis: ${data.sentiment}`);
+  }
+  res.status(200).send('OK');
+});
+```
+</Expandable>
+
+With Indrox, you unlock productivity gains tailored to your business. Contact us to begin your transformation today.

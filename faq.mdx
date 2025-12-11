@@ -1,0 +1,122 @@
+---
+title: Frequently Asked Questions
+description: Answers to common inquiries about working with Indrox, covering pricing, timelines, and support.
+---
+
+## Overview
+
+Indrox delivers custom software development, process automation, and AI integration services. You can find quick answers to frequent questions about pricing, project timelines, and support below. Use the expandable sections for details tailored to your business needs, whether you are an SMB, startup, or enterprise.
+
+<Columns cols={3}>
+  <Card title="Pricing & Packages" icon="dollar-sign" href="#pricing">
+    Explore our flexible pricing models and service tiers.
+  </Card>
+  <Card title="Timelines & Deliverables" icon="calendar" href="#timelines">
+    Understand project phases and expected outcomes.
+  </Card>
+  <Card title="Support & Communication" icon="message-circle" href="#support">
+    Learn about our ongoing client support.
+  </Card>
+</Columns>
+
+## Service Pricing and Packages
+
+Indrox offers tiered packages to match your scale and requirements.
+
+| Package | Target | Starting Price | Key Features |
+|---------|--------|----------------|--------------|
+| Starter | SMBs | `{{"$5,000"}}` | Basic automation, 1-2 modules, 4 weeks |
+| Growth | Startups | `{{"$15,000"}}` | AI integration, custom UI, 8 weeks |
+| Enterprise | Large businesses | Custom quote | Full-stack, scalable architecture, ongoing support |
+
+<Callout kind="tip">
+  Contact sales for a personalized quote based on your specific needs.
+</Callout>
+
+<ExpandableGroup>
+  <Expandable title="How do I choose the right package?" default-open="true">
+    Assess your current processes and growth goals. For example, SMBs start with the Starter package for quick wins like invoice automation. Startups benefit from Growth for AI-driven features such as predictive analytics.
+  </Expandable>
+  <Expandable title="Are there additional costs?">
+    Core packages include development and testing. Optional add-ons like advanced AI models or dedicated hosting incur extra fees, discussed upfront.
+  </Expandable>
+</ExpandableGroup>
+
+## Project Timelines and Deliverables
+
+Projects follow a structured Agile process to ensure transparency.
+
+```mermaid
+graph TD
+    A[Discovery] --> B[Design]
+    B --> C[Development]
+    C --> D[Testing]
+    D --> E[Deployment]
+    E --> F[Handover]
+```
+
+<Steps>
+  <Step title="Discovery" icon="search">
+    Define requirements and scope. Deliverable: Project roadmap.
+  </Step>
+  <Step title="Design & Development" icon="code">
+    Build prototypes and core features. Weekly demos keep you informed.
+  </Step>
+  <Step title="Testing & Launch" icon="check-circle">
+    QA and deployment. Final deliverables include source code and documentation.
+  </Step>
+</Steps>
+
+<Tabs>
+  <Tab title="SMB Projects" icon="users">
+    Typical timeline: 4-6 weeks. Focus on rapid deployment of 2-3 key automations.
+  </Tab>
+  <Tab title="Enterprise Projects" icon="building">
+    12+ weeks. Includes scalability testing and compliance checks.
+  </Tab>
+</Tabs>
+
+## Client Support and Communication
+
+You receive dedicated support throughout and beyond the project.
+
+<CodeGroup tabs="Slack,Email,Portal">
+  ```javascript
+  // Slack integration example
+  const slackClient = require('@slack/web-api');
+  const token = process.env.SLACK_TOKEN;
+  const client = new slackClient.WebClient(token);
+  await client.chat.postMessage({
+    channel: '#project-updates',
+    text: 'Weekly status: On track for milestone 2.'
+  });
+  ```
+  ```python
+  # Email notification example
+  import smtplib
+  from email.mime.text import MIMEText
+  msg = MIMEText('Project update: Milestone achieved.')
+  msg['Subject'] = 'Indrox Project Status'
+  msg['From'] = 'support@indrox.com'
+  msg['To'] = 'client@yourcompany.com'
+  server.send_message(msg)
+  ```
+  ```bash
+  # Client portal access
+  curl -H "Authorization: Bearer YOUR_TOKEN" \
+       https://portal.indrox.com/api/status
+  ```
+</CodeGroup>
+
+<Callout kind="info">
+  Expect daily stand-ups via Slack and bi-weekly reviews. Post-launch support starts at 30 days free.
+</Callout>
+
+<ExpandableGroup>
+  <Expandable title="What communication channels are available?">
+    Primary: Slack for real-time, email for formal updates, and a secure portal for artifacts.
+  </Expandable>
+  <Expandable title="How do I escalate issues?">
+    Use the portal's ticket system or contact your account manager directly.
+  </Expandable>
+</ExpandableGroup>

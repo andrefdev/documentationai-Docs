@@ -1,0 +1,147 @@
+---
+title: Indrox Services Guide
+description: In-depth exploration of Indrox's key offerings, including custom software, automation, and AI solutions.
+---
+
+## Overview
+
+Indrox delivers tailored technology solutions to streamline your business operations. You access custom software development, process automation, and AI integration services designed for SMBs, startups, and enterprises. These offerings reduce costs and boost scalability through modular architecture and AI-driven efficiency.
+
+<Columns cols={3}>
+  <Card title="Custom Software" icon="code" href="#custom-software">
+    Build bespoke applications that fit your exact needs.
+  </Card>
+  <Card title="Process Automation" icon="zap" href="#process-automation">
+    Automate repetitive tasks to save time and resources.
+  </Card>
+  <Card title="AI Integration" icon="brain" href="#ai-integration">
+    Embed intelligent features to optimize decisions.
+  </Card>
+</Columns>
+
+## Custom Software Development
+
+Develop scalable applications with Indrox's custom software services. You define requirements, and the team crafts modular solutions using modern stacks like React, Node.js, and cloud-native architectures.
+
+<Steps>
+  <Step title="Define Requirements" icon="edit-3">
+    Outline your business needs and user stories.
+  </Step>
+  <Step title="Prototype & Build" icon="code">
+    Review interactive prototypes before full development.
+  </Step>
+  <Step title="Deploy & Maintain" icon="rocket">
+    Launch securely with ongoing support.
+  </Step>
+</Steps>
+
+<CodeGroup tabs="React,Node.js">
+  ```jsx
+  // Example React component for a dashboard
+  import { useState } from 'react';
+
+  function Dashboard() {
+    const [data, setData] = useState([]);
+    return (
+      <div className="dashboard">
+        <h2>Your Metrics</h2>
+        {data.map(item => <div key={item.id}>{item.value}</div>)}
+      </div>
+    );
+  }
+  ```
+  ```javascript
+  // Node.js API endpoint example
+  const express = require('express');
+  const app = express();
+
+  app.get('/api/metrics', (req, res) => {
+    res.json({ metrics: [{ id: 1, value: 150 }] });
+  });
+
+  app.listen(3000);
+  ```
+</CodeGroup>
+
+## Process Automation Techniques
+
+Automate workflows to eliminate manual effort. Indrox implements techniques like RPA and script-based orchestration tailored to your processes.
+
+<Tabs>
+  <Tab title="RPA Setup" icon="bot">
+    Use tools like UiPath for UI automation.
+
+    ```bash
+    # Install RPA dependencies
+    pip install robotframework
+    robot your-automation-suite.robot
+    ```
+  </Tab>
+  <Tab title="Script Automation" icon="play">
+    Deploy Python scripts for serverless tasks.
+
+    ```python
+    import schedule
+    import time
+
+    def job():
+        print("Automated report generated")
+
+    schedule.every().day.at("09:00").do(job)
+    while True:
+        schedule.run_pending()
+        time.sleep(60)
+    ```
+  </Tab>
+</Tabs>
+
+<Callout kind="tip">
+  Start with high-impact processes like invoicing to see quick ROI.
+</Callout>
+
+## AI Integration for Business Optimization
+
+Integrate AI to enhance decision-making and predictive analytics. Indrox embeds models for tasks like customer segmentation and demand forecasting.
+
+<ExpandableGroup>
+  <Expandable title="Integration Steps" default-open="true">
+    1. Assess data sources.
+    2. Train models on your datasets.
+    3. Deploy via APIs.
+  </Expandable>
+  <Expandable title="Example Model">
+    Simple scikit-learn classifier for optimization.
+  </Expandable>
+</ExpandableGroup>
+
+<CodeGroup tabs="Python,Deployment">
+  ```python
+  # Customer segmentation model
+  from sklearn.cluster import KMeans
+  import pandas as pd
+
+  df = pd.read_csv('customers.csv')
+  kmeans = KMeans(n_clusters=3)
+  segments = kmeans.fit_predict(df[['spend', 'visits']])
+  print(segments)
+  ```
+  ```yaml
+  # Docker deployment config
+  version: '3'
+  services:
+    ai-model:
+      image: your-ai-image
+      ports:
+        - "8080:8080"
+  ```
+</CodeGroup>
+
+| Service | Key Benefit | Ideal For |
+|---------|-------------|-----------|
+| Custom Software | Scalability | Enterprises |
+| Automation | Cost Savings | SMBs |
+| AI Integration | Insights | Startups |
+
+<Callout kind="success">
+  Contact Indrox to schedule a free consultation and roadmap your transformation.
+</Callout>

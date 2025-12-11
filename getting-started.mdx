@@ -1,0 +1,116 @@
+---
+title: Getting Started with Indrox Services
+description: Step-by-step guide to initiating a project with Indrox, from initial contact to project kickoff.
+---
+
+## Overview
+
+Indrox delivers custom software development solutions powered by AI and modular architecture. You can optimize processes, automate workflows, and scale efficiently whether you're an SMB, startup, or enterprise. This guide walks you through starting your project, from consultation to kickoff.
+
+<Callout kind="tip">
+  Prepare a high-level project overview before contacting us to streamline discussions.
+</Callout>
+
+## Schedule a Consultation
+
+Begin by booking a free 30-minute consultation. Our team assesses your needs and outlines potential solutions.
+
+<Steps>
+  <Step title="Visit the Contact Page" icon="external-link">
+    Navigate to the [Indrox contact form](https://indrox.com/contact) and select "Schedule Consultation".
+  </Step>
+  <Step title="Fill Out the Form" icon="edit-3">
+    Provide your business details, project goals, and preferred times. Expect a response within 24 hours.
+  </Step>
+  <Step title="Join the Call" icon="video">
+    Use the provided Zoom link. Share your screen if you have wireframes or documents ready.
+  </Step>
+</Steps>
+
+## Gather Project Requirements
+
+During the consultation, define your requirements. Use this structured approach to ensure clarity.
+
+<Tabs>
+  <Tab title="SMBs" icon="building-2">
+    Focus on cost-effective automation. Example priorities: inventory tracking, customer portals.
+  </Tab>
+  <Tab title="Startups" icon="zap">
+    Emphasize rapid prototyping and scalability. Prioritize MVP features with AI enhancements.
+  </Tab>
+  <Tab title="Enterprises" icon="globe">
+    Stress integration with existing systems and compliance. Include modular architecture for future expansions.
+  </Tab>
+</Tabs>
+
+Document requirements in JSON format for precision. Here's an example:
+
+<CodeGroup tabs="JSON,YAML">
+```json
+{
+  "project": "Customer Portal",
+  "features": [
+    "User authentication",
+    "AI-driven recommendations",
+    "Modular dashboard"
+  ],
+  "techStack": ["React", "Node.js", "PostgreSQL"],
+  "timeline": "3 months",
+  "budgetRange": "50k-100k"
+}
+```
+
+```yaml
+project: Customer Portal
+features:
+  - User authentication
+  - AI-driven recommendations
+  - Modular dashboard
+techStack:
+  - React
+  - Node.js
+  - PostgreSQL
+timeline: 3 months
+budgetRange: "50k-100k"
+```
+</CodeGroup>
+
+| Requirement Type | Description | Priority |
+|------------------|-------------|----------|
+| Functional | Core user flows | High |
+| Non-Functional | Performance `<1s` load times | Medium |
+| Integration | API endpoints | High |
+
+## Onboarding and Team Introduction
+
+After approval, enter onboarding. Sign the contract, set up tools, and meet your dedicated team.
+
+<Columns cols={2}>
+  <Card title="Project Manager" icon="users" href="/docs/team/project-manager">
+    Coordinates timelines and communication.
+  </Card>
+  <Card title="AI Specialist" icon="brain" href="/docs/team/ai-specialist">
+    Integrates machine learning models.
+  </Card>
+  <Card title="Developer Lead" icon="code" href="/docs/team/developer">
+    Oversees modular code architecture.
+  </Card>
+  <Card title="QA Engineer" icon="check-circle" href="/docs/team/qa">
+    Ensures scalability and reliability.
+  </Card>
+</Columns>
+
+<ExpandableGroup>
+  <Expandable title="What tools do we use for collaboration?" default-open="true">
+    Slack for daily updates, Jira for task tracking, GitHub for code reviews, and Notion for documentation.
+  </Expandable>
+  <Expandable title="How long until first deliverable?">
+    Typically 2-4 weeks for a working prototype, depending on complexity.
+  </Expandable>
+</ExpandableGroup>
+
+<Callout kind="success">
+  Your project kicks off with a detailed roadmap shared via shared drive.
+</Callout>
+
+Follow these steps to launch efficiently and achieve scalable results with Indrox.
